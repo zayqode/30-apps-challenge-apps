@@ -1,0 +1,28 @@
+Dropause
+Copyright (c) 2026 zayqode. All rights reserved.
+
+Dropause is free of charge. Its source code is not public.
+
+You may
+- install and use Dropause on any number of computers, for personal or
+  commercial work;
+- do whatever you want with the videos and timelines you make with it. They
+  are yours.
+
+Unless you have written permission, you may not
+- sell or rent Dropause, or publish copies of it. Share the link to the
+  official download page instead;
+- modify Dropause, or publish a modified version of it;
+- decompile or reverse engineer Dropause, except where the law or the licence
+  of an included component allows it.
+
+Included components
+FFmpeg and the other third-party components keep their own licences, listed in
+the "licenses" folder. Nothing above limits the rights those licences give you.
+In particular, you may replace the FFmpeg files with your own compatible build.
+
+No warranty
+Dropause is provided "as is", without warranty of any kind, express or implied.
+To the extent permitted by law, the author is not liable for any damage or loss
+of data arising from its use. Rights that the law gives you as a consumer are
+not affected.
